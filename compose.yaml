@@ -14,4 +14,4 @@ services:
 
 
 
-docker run --name -p 3000:3000 -d
+docker run --name -p 3000:3000 -d 

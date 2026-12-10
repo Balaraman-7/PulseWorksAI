@@ -79,8 +79,9 @@ app.get("/",(req,res)=>{
 
 mongoose.connect(process.env.MONGO_URL).then(()=>{
     logger.info("MongoDB connected");
-    server.listen(3000,()=>{
-        logger.info("API running at http://localhost:3000");
+    const port = process.env.PORT || 3000;
+    server.listen(port,()=>{
+        logger.info(`API running on port ${port}`);
     });
 }).catch((error)=>{
     logger.error("Could not start the application", { error: error.message });
