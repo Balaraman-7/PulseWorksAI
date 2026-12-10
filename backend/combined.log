@@ -1,0 +1,732 @@
+{"level":"error","message":"Could not start the application:","timestamp":"2026-12-08T04:27:12.754Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2026-12-08T04:28:44.592Z"}
+{"level":"info","message":"API running at http://localhost:3000","timestamp":"2026-12-08T04:28:44.600Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2026-12-08T04:30:42.935Z"}
+{"level":"info","message":"API running at http://localhost:3000","timestamp":"2026-12-08T04:30:42.945Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2026-12-08T04:31:13.259Z"}
+{"level":"info","message":"API running at http://localhost:3000","timestamp":"2026-12-08T04:31:13.266Z"}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:31:32.483Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:31:32.492Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:34:18.616Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:34:18.627Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:34:20.852Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:34:20.862Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:36:27.986Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:36:27.996Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-08T04:37:07.256Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1257f685842a978bc0517e',
+  level: 'info',
+  timestamp: '2026-12-08T04:37:07.268Z'
+}
+{
+  message: 'Received request: POST /api/auth/login',
+  level: 'info',
+  timestamp: '2026-12-08T04:39:18.053Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:39:20.535Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:39:20.545Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:40:28.600Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:40:28.612Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:42:33.213Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:42:33.224Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:44:03.280Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:44:03.290Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:47:20.988Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:47:21.000Z'
+}
+{
+  message: 'Received request: GET /api/users',
+  level: 'info',
+  timestamp: '2026-12-08T04:47:57.950Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:47:57 +0000] "GET /api/users HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:47:57.960Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:47:59 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:47:59.477Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:47:59 +0000] "OPTIONS /api/workspace/6b1257f685842a978bc0517e HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:47:59.482Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-08T04:47:59.487Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1257f685842a978bc0517e',
+  level: 'info',
+  timestamp: '2026-12-08T04:47:59.506Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:47:59 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:47:59.635Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:47:59 +0000] "GET /api/workspace/6b1257f685842a978bc0517e HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:47:59.659Z'
+}
+{
+  message: 'Received request: GET /api/users',
+  level: 'info',
+  timestamp: '2026-12-08T04:48:00.648Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:48:00 +0000] "GET /api/users HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:48:00.650Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:48:25 +0000] "OPTIONS /api/users HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:48:25.315Z'
+}
+{
+  message: 'Received request: POST /api/users',
+  level: 'info',
+  timestamp: '2026-12-08T04:48:25.340Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:48:25 +0000] "POST /api/users HTTP/1.1" 201 244 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:48:25.342Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:52:17 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:52:17.132Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:52:17 +0000] "OPTIONS /api/workspace/6b1257f685842a978bc0517e HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:52:17.134Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-08T04:52:17.136Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1257f685842a978bc0517e',
+  level: 'info',
+  timestamp: '2026-12-08T04:52:17.180Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:52:17 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:52:17.193Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:52:17 +0000] "GET /api/workspace/6b1257f685842a978bc0517e HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:52:17.202Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:52:19 +0000] "OPTIONS /api/tasks?workspaceId=6b1257f685842a978bc0517e HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:52:19.523Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-08T04:52:19.533Z'
+}
+{
+  message: 'Received request: GET /api/tasks',
+  level: 'info',
+  timestamp: '2026-12-08T04:52:19.539Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:52:19 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:52:19.572Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:52:19 +0000] "GET /api/tasks?workspaceId=6b1257f685842a978bc0517e HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:52:19.629Z'
+}
+{
+  message: 'Received request: GET /api/users',
+  level: 'info',
+  timestamp: '2026-12-08T04:52:22.802Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:52:22 +0000] "GET /api/users HTTP/1.1" 200 244 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:52:22.804Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:56:22 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:56:22.095Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:56:22 +0000] "OPTIONS /api/tasks?workspaceId=6b1257f685842a978bc0517e HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:56:22.099Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-08T04:56:22.100Z'
+}
+{
+  message: 'Received request: GET /api/tasks',
+  level: 'info',
+  timestamp: '2026-12-08T04:56:22.107Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:56:22 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:56:22.126Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:56:22 +0000] "GET /api/tasks?workspaceId=6b1257f685842a978bc0517e HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:56:22.130Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-08T04:56:22.881Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:56:22 +0000] "OPTIONS /api/workspace/6b1257f685842a978bc0517e HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:56:22.885Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:56:22 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:56:22.890Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1257f685842a978bc0517e',
+  level: 'info',
+  timestamp: '2026-12-08T04:56:22.892Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:56:22 +0000] "GET /api/workspace/6b1257f685842a978bc0517e HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:56:22.907Z'
+}
+{
+  message: 'Received request: GET /api/users',
+  level: 'info',
+  timestamp: '2026-12-08T04:56:24.216Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:56:24 +0000] "GET /api/users HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:56:24.219Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:23.918Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:23.928Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:25.790Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:25.798Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:37:29 +0000] "OPTIONS /api/auth/login HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:37:29.954Z'
+}
+{
+  message: 'Received request: POST /api/auth/login',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:30.321Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:37:30 +0000] "POST /api/auth/login HTTP/1.1" 200 392 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:37:30.439Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:37:30 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:37:30.481Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:30.495Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:32.861Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:32.870Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T09:52:30.298Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T09:52:30.309Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T10:14:10.150Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T10:14:10.161Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T10:14:23.410Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T10:14:25.690Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T10:14:25.702Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T10:34:59.042Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T10:34:59.053Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-09T03:27:31.060Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T03:27:31.071Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-09T03:27:33.576Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T03:27:33.584Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:03:27:54 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T03:27:54.358Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-09T03:27:54.362Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:03:27:54 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T03:27:54.468Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:03:27:54 +0000] "OPTIONS /api/workspace/6b1257f685842a978bc0517e HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T03:27:54.494Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1257f685842a978bc0517e',
+  level: 'info',
+  timestamp: '2026-12-09T03:27:54.496Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:03:27:54 +0000] "GET /api/workspace/6b1257f685842a978bc0517e HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T03:27:54.557Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:03:27:58 +0000] "OPTIONS /api/workspace/6b1588893fdf6b59bcccf409 HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T03:27:58.175Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1588893fdf6b59bcccf409',
+  level: 'info',
+  timestamp: '2026-12-09T03:27:58.177Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:03:27:58 +0000] "GET /api/workspace/6b1588893fdf6b59bcccf409 HTTP/1.1" 200 336 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T03:27:58.192Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-09T04:35:03.598Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T04:35:03.604Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-09T04:35:05.089Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T04:35:05.099Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-09T04:59:00.023Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T04:59:00.029Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-09T05:16:27.841Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T05:16:27.847Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:06:58:59 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T06:58:59.456Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:06:58:59 +0000] "OPTIONS /api/workspace/6b1588893fdf6b59bcccf409 HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T06:58:59.461Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-09T06:58:59.463Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1588893fdf6b59bcccf409',
+  level: 'info',
+  timestamp: '2026-12-09T06:58:59.479Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:06:58:59 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T06:58:59.520Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:06:58:59 +0000] "GET /api/workspace/6b1588893fdf6b59bcccf409 HTTP/1.1" 200 336 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T06:58:59.534Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-10T02:22:27.139Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-10T02:22:27.149Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-10T02:22:28.932Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-10T02:22:28.940Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:22:46 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:22:46.673Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:22:46 +0000] "OPTIONS /api/workspace/6b1588893fdf6b59bcccf409 HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:22:46.675Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-10T02:22:46.678Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:22:46 +0000] "GET /api/workspace HTTP/1.1" 401 74 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:22:46.686Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1588893fdf6b59bcccf409',
+  level: 'info',
+  timestamp: '2026-12-10T02:22:46.688Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:22:46 +0000] "GET /api/workspace/6b1588893fdf6b59bcccf409 HTTP/1.1" 401 74 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:22:46.691Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:22:54 +0000] "OPTIONS /api/auth/login HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:22:54.943Z'
+}
+{
+  message: 'Received request: POST /api/auth/login',
+  level: 'info',
+  timestamp: '2026-12-10T02:22:55.196Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-10T02:22:57.732Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-10T02:22:57.740Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:23:10 +0000] "OPTIONS /api/auth/login HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:23:10.674Z'
+}
+{
+  message: 'Received request: POST /api/auth/login',
+  level: 'info',
+  timestamp: '2026-12-10T02:23:10.704Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:23:10 +0000] "POST /api/auth/login HTTP/1.1" 200 392 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:23:10.828Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:23:10 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:23:10.875Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:23:10 +0000] "OPTIONS /api/tasks?workspaceId=6b1588893fdf6b59bcccf409 HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:23:10.878Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-10T02:23:10.880Z'
+}
+{
+  message: 'Received request: GET /api/tasks',
+  level: 'info',
+  timestamp: '2026-12-10T02:23:10.894Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:23:10 +0000] "GET /api/tasks?workspaceId=6b1588893fdf6b59bcccf409 HTTP/1.1" 200 380 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:23:10.962Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:23:10 +0000] "GET /api/workspace HTTP/1.1" 200 244 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:23:10.971Z'
+}
+{
+  message: 'Received request: GET /api/users',
+  level: 'info',
+  timestamp: '2026-12-10T02:23:14.394Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:23:14 +0000] "GET /api/users HTTP/1.1" 200 163 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:23:14.397Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-10T02:23:14.897Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:23:14 +0000] "OPTIONS /api/workspace/6b1588893fdf6b59bcccf409 HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:23:14.901Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1588893fdf6b59bcccf409',
+  level: 'info',
+  timestamp: '2026-12-10T02:23:14.904Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:23:14 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:23:14.911Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:23:14 +0000] "GET /api/workspace/6b1588893fdf6b59bcccf409 HTTP/1.1" 200 336 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:23:14.953Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-10T02:23:45.266Z'
+}
+{
+  message: 'API running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-10T02:23:45.274Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:37:26 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:37:26.900Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:37:26 +0000] "OPTIONS /api/workspace/6b1588893fdf6b59bcccf409 HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:37:26.903Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-10T02:37:26.908Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1588893fdf6b59bcccf409',
+  level: 'info',
+  timestamp: '2026-12-10T02:37:26.917Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:37:26 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:37:26.945Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:02:37:26 +0000] "GET /api/workspace/6b1588893fdf6b59bcccf409 HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T02:37:26.953Z'
+}
