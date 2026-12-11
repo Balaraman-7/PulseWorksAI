@@ -1,19 +1,17 @@
-FROM node:26-alpine AS builder
+FROM node:22-alpine AS builder
 
 WORKDIR ./app
 
-COPY package.json package-lock-json
+COPY package.json package-lock.json .
 
 RUN npm install
 
 COPY . .
 
-EXPOSE 5173
+RUN npm run build
 
-CMD ["npm", "run", "dev"]
+FROM nginx:alpine
 
-FROM nginx:alphine
-
-COPY --from=builder /app/dist/ /usr/nginx/html/
+COPY --from=builder /app/dist /usr/share/nginx/html
 
 EXPOSE 80
