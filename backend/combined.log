@@ -800,3 +800,363 @@
   message: 'Could not start the application',
   timestamp: '2026-12-11T04:03:53.588Z'
 }
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-11T04:05:10.581Z'
+}
+{
+  message: 'API running on port 3000',
+  level: 'info',
+  timestamp: '2026-12-11T04:05:10.597Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:07:24 +0000] "OPTIONS /api/auth/login HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:07:24.757Z'
+}
+{
+  message: 'Received request: POST /api/auth/login',
+  level: 'info',
+  timestamp: '2026-12-11T04:07:24.806Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:07:25 +0000] "POST /api/auth/login HTTP/1.1" 401 39 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:07:25.027Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:00 +0000] "OPTIONS /api/auth/register HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:00.753Z'
+}
+{
+  message: 'Received request: POST /api/auth/register',
+  level: 'info',
+  timestamp: '2026-12-11T04:10:00.756Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:00 +0000] "POST /api/auth/register HTTP/1.1" 201 232 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:00.970Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:17 +0000] "OPTIONS /api/auth/login HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:17.131Z'
+}
+{
+  message: 'Received request: POST /api/auth/login',
+  level: 'info',
+  timestamp: '2026-12-11T04:10:17.133Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:17 +0000] "POST /api/auth/login HTTP/1.1" 200 412 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:17.404Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:17 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:17.476Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:10:17.483Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:17 +0000] "GET /api/workspace HTTP/1.1" 200 2 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:17.643Z'
+}
+{
+  message: 'Received request: GET /api/users',
+  level: 'info',
+  timestamp: '2026-12-11T04:10:22.964Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:22 +0000] "GET /api/users HTTP/1.1" 200 163 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:22.966Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:24 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:24.936Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:10:24.940Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:25 +0000] "GET /api/workspace HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:25.097Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:10:25.934Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:26 +0000] "GET /api/workspace HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:26.062Z'
+}
+{
+  message: 'Received request: GET /api/users',
+  level: 'info',
+  timestamp: '2026-12-11T04:10:27.199Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:27 +0000] "GET /api/users HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:27.201Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:10:28.304Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:10:28 +0000] "GET /api/workspace HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:10:28.418Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:11:38 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:11:38.036Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:11:38.041Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:11:38 +0000] "GET /api/workspace HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:11:38.149Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:11:40.068Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:11:40 +0000] "GET /api/workspace HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:11:40.188Z'
+}
+{
+  message: 'Received request: GET /api/users',
+  level: 'info',
+  timestamp: '2026-12-11T04:11:41.285Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:11:41 +0000] "GET /api/users HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:11:41.286Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:12:42 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:12:42.626Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:12:42.629Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:12:42 +0000] "GET /api/workspace HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:12:42.856Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:12:49 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:12:49.496Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:12:49.505Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:12:49 +0000] "GET /api/workspace HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:12:49.590Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:12:52.202Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:12:52 +0000] "GET /api/workspace HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:12:52.358Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:02 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:02.366Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:13:02.369Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:02 +0000] "GET /api/workspace HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:02.544Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:06 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:06.199Z'
+}
+{
+  message: 'Received request: POST /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:13:06.201Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:06 +0000] "POST /api/workspace HTTP/1.1" 201 190 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:06.692Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:06 +0000] "OPTIONS /api/workspace/6b1b7852984f8c82167a70d2 HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:06.718Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1b7852984f8c82167a70d2',
+  level: 'info',
+  timestamp: '2026-12-11T04:13:06.720Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:07 +0000] "GET /api/workspace/6b1b7852984f8c82167a70d2 HTTP/1.1" 200 266 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:07.269Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:13 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:13.446Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:13 +0000] "OPTIONS /api/tasks?workspaceId=6b1b7852984f8c82167a70d2 HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:13.447Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:13:13.450Z'
+}
+{
+  message: 'Received request: GET /api/tasks',
+  level: 'info',
+  timestamp: '2026-12-11T04:13:13.453Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:13 +0000] "GET /api/tasks?workspaceId=6b1b7852984f8c82167a70d2 HTTP/1.1" 200 2 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:13.741Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:13 +0000] "GET /api/workspace HTTP/1.1" 200 147 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:13.771Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:34 +0000] "OPTIONS /api/tasks HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:34.064Z'
+}
+{
+  message: 'Received request: POST /api/tasks',
+  level: 'info',
+  timestamp: '2026-12-11T04:13:34.066Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:13:34 +0000] "POST /api/tasks HTTP/1.1" 201 312 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:13:34.348Z'
+}
+{
+  message: 'Received request: GET /api/users',
+  level: 'info',
+  timestamp: '2026-12-11T04:26:25.682Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:26:25 +0000] "GET /api/users HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:26:25.684Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:26:27 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:26:27.251Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:26:27 +0000] "OPTIONS /api/workspace/6b1b7852984f8c82167a70d2 HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:26:27.252Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:26:27.255Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1b7852984f8c82167a70d2',
+  level: 'info',
+  timestamp: '2026-12-11T04:26:27.262Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:27:00 +0000] "GET /api/workspace/6b1b7852984f8c82167a70d2 HTTP/1.1" 500 47 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:27:00.349Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:27:07 +0000] "GET /api/workspace HTTP/1.1" - - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:27:07.195Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:58:57 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:58:57.480Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:58:57 +0000] "OPTIONS /api/workspace/6b1b7852984f8c82167a70d2 HTTP/1.1" 204 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:58:57.484Z'
+}
+{
+  message: 'Received request: GET /api/workspace',
+  level: 'info',
+  timestamp: '2026-12-11T04:58:57.485Z'
+}
+{
+  message: 'Received request: GET /api/workspace/6b1b7852984f8c82167a70d2',
+  level: 'info',
+  timestamp: '2026-12-11T04:58:57.537Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:59:27 +0000] "GET /api/workspace HTTP/1.1" 500 40 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:59:27.501Z'
+}
+{
+  message: '::1 - - [11/Dec/2026:04:59:27 +0000] "GET /api/workspace/6b1b7852984f8c82167a70d2 HTTP/1.1" 500 47 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-11T04:59:27.546Z'
+}
